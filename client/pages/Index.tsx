@@ -1,17 +1,46 @@
 import { Link } from "react-router-dom";
 
 const SPECIALTIES = [
-  { name: "Cardiac Surgery", path: "/products/cardiac-surgery" },
-  { name: "Critical Care", path: "/products/critical-care" },
-  { name: "Cardiology", path: "/products/cardiology" },
-  { name: "Urology", path: "/products/urology" },
-  { name: "Nephrology", path: "/products/nephrology" },
+  {
+    name: "Cardiac Surgery",
+    path: "/products/cardiac-surgery",
+    link: "https://pub-10ccb50a4d4b46238612e65c230433a0.r2.dev/categories/Cardiac%20Surgery.png",
+  },
+  {
+    name: "Critical Care",
+    path: "/products/critical-care",
+    link: "https://pub-10ccb50a4d4b46238612e65c230433a0.r2.dev/categories/Critical%20care.png",
+  },
+  {
+    name: "Cardiology",
+    path: "/products/cardiology",
+    link: "https://pub-10ccb50a4d4b46238612e65c230433a0.r2.dev/categories/Cardiology.png",
+  },
+  {
+    name: "Urology",
+    path: "/products/urology",
+    link: "https://pub-10ccb50a4d4b46238612e65c230433a0.r2.dev/categories/Urology.png",
+  },
+  {
+    name: "Nephrology",
+    path: "/products/nephrology",
+    link: "https://pub-10ccb50a4d4b46238612e65c230433a0.r2.dev/categories/Nephrology.png",
+  },
   {
     name: "Interventional Radiology",
     path: "/products/interventional-radiology",
+    link: "https://pub-10ccb50a4d4b46238612e65c230433a0.r2.dev/categories/IR.png",
   },
-  { name: "Anesthesiology", path: "/products/anesthesiology" },
-  { name: "Gastroenterology", path: "/products/gastroenterology" },
+  {
+    name: "Anesthesiology",
+    path: "/products/anesthesiology",
+    link: "https://pub-10ccb50a4d4b46238612e65c230433a0.r2.dev/categories/Anest.png",
+  },
+  {
+    name: "Gastroenterology",
+    path: "/products/gastroenterology",
+    link: "https://pub-10ccb50a4d4b46238612e65c230433a0.r2.dev/categories/Gastro.png",
+  },
 ];
 
 export default function Index() {
@@ -119,6 +148,7 @@ export default function Index() {
                 to={specialty.path}
                 className="group p-6 bg-white border border-border rounded-lg hover:border-accent hover:shadow-lg transition-all duration-200"
               >
+                <img src={specialty.link} alt={specialty.name} />
                 <div className="flex items-center justify-between mb-2">
                   <h3 className="text-lg font-semibold text-primary group-hover:text-accent transition-colors">
                     {specialty.name}
