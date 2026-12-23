@@ -200,12 +200,12 @@ export const PRODUCTS: Product[] = [
 ];
 
 export const CATEGORY_IMAGES: Record<string, string> = {
-    "cardiac-surgery": "https://images.unsplash.com/photo-1551076805-e1869033e561?auto=format&fit=crop&q=80&w=2000",
-    "critical-care": "https://images.unsplash.com/photo-1530497610245-94d3c16cda28?auto=format&fit=crop&q=80&w=2000",
-    cardiology: "https://images.unsplash.com/photo-1628348068343-c6a848d2b6dd?auto=format&fit=crop&q=80&w=2000",
-    urology: "https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&q=80&w=2000",
-    nephrology: "https://images.unsplash.com/photo-1579154204601-01588f351e67?auto=format&fit=crop&q=80&w=2000",
-    "interventional-radiology": "https://images.unsplash.com/photo-1579684385180-60b8b2cb1e3e?auto=format&fit=crop&q=80&w=2000",
-    anesthesiology: "https://images.unsplash.com/photo-1631815588090-d4bfec5b1ccb?auto=format&fit=crop&q=80&w=2000",
-    gastroenterology: "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&q=80&w=2000",
+    "cardiac-surgery": "https://pub-10ccb50a4d4b46238612e65c230433a0.r2.dev/categories/Cardiac%20Surgery.png",
+    "critical-care": "https://pub-10ccb50a4d4b46238612e65c230433a0.r2.dev/categories/Critical%20care.png",
+    cardiology: "https://pub-10ccb50a4d4b46238612e65c230433a0.r2.dev/categories/Cardiology.png",
+    urology: "https://pub-10ccb50a4d4b46238612e65c230433a0.r2.dev/categories/Urology.png",
+    nephrology: "https://pub-10ccb50a4d4b46238612e65c230433a0.r2.dev/categories/Nephrology.png",
+    "interventional-radiology": "https://pub-10ccb50a4d4b46238612e65c230433a0.r2.dev/categories/IR.png",
+    anesthesiology: "https://pub-10ccb50a4d4b46238612e65c230433a0.r2.dev/categories/Anest.png",
+    gastroenterology: "https://pub-10ccb50a4d4b46238612e65c230433a0.r2.dev/categories/Gastro.png",
 };
